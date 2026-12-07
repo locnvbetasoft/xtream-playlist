@@ -37,8 +37,8 @@ Password: 4B6S725
    ```
 ```
 ServerUrl: http://xtremeott.site
-Username:2BX4QS5
-Password:W7D373L
+Username: 2BX4QS5
+Password: W7D373L
    ```
 ```
 ServerUrl: http://xtremeott.site
@@ -65,7 +65,7 @@ Password: tmcdonald
 ```
 ServerUrl: http://apk4k.org:80
 Username: salama01159670700
-Password:01159670700ssshhh
+Password: 01159670700ssshhh
    ```
 ```
 ServerUrl: http://xtremeott.site
