@@ -11,16 +11,7 @@ The following are example M3u8 and Xtream playlist credentials for free channels
 
 
 
-```
-ServerUrl: http://sopa.top:80
-Username: rogerio1234
-Password: rogerio1234
-   ```
-```
-ServerUrl: http://ottsansat.org:88
-Username: 02061260013184
-Password: yItZfmuTvqPSNRz
-   ```
+
 ```
 ServerUrl: http://xtremeott.site
 Username:2BX4QS5
