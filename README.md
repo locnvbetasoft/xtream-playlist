@@ -77,5 +77,22 @@ ServerUrl: http://xtremeott.site
 Username: 2e3ljpj
 Password: wnsmmkf
    ```
-
-
+   ```
+ServerUrl: http://iboplayer8k.site:80
+Username: PHV72FV
+Password: Q4A1AKF
+   ```
+```
+ServerUrl: http://iboplayer8k.site:80
+Username: ND2GV1Y
+Password: LUMUARG
+   ```
+```
+ServerUrl: http://iboplayer8k.site:80
+Username: N12MMGCE397
+Password: 8LWGCDT
+   ```
+```
+ServerUrl: http://iboplayer8k.site:80
+Username: Muhamedadtetov
+Password: 67TM962
