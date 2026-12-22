@@ -10,16 +10,7 @@ Using IPTV M3u8 links in 2025 is an excellent way to enhance your TV viewing exp
 The following are example M3u8 and Xtream playlist credentials for free channels.  **Please be aware that these channels may not be reliable and may be changed/removed at any time.**
 
 
-```
-ServerUrl: http://iboplayer8k.site
-Username: TJLPESQ
-Password: 322DS25
-   ```
-```
-ServerUrl: http://iboplayer8k.site
-Username: MZPE7JK
-Password: YDPVDJQ
-   ```
+
 ```
 ServerUrl: http://bestukbird.com
 Username: 1P6BD9D
