@@ -90,7 +90,7 @@ Password: 67TM962
    ```
 
 <!-- xtream-accounts:start -->
-Cập nhật lần cuối: 2026-12-25 18:42:59 +0700
+Cập nhật lần cuối: 2026-12-26 00:43:06 +0700
 
 ```
 ServerUrl: http://000.clubxxc.com:8080
@@ -132,12 +132,6 @@ Password: UITQX57XGM
 ServerUrl: http://crystalott.net:80
 Username: NIQVR3VHSZ
 Password: QQFCQBIGR6
-```
-
-```
-ServerUrl: http://crystalott.net:80
-Username: WPKXUXZKUU
-Password: GYIU5T6PEZ
 ```
 
 ```
@@ -270,12 +264,6 @@ Password: 83619085357890
 ServerUrl: http://miotvtop.hdwcam.com:8080
 Username: 18c8e7043743
 Password: e7043743
-```
-
-```
-ServerUrl: http://neorpahe.top:8080
-Username: 4631775306592
-Password: 30a97c5522c1
 ```
 
 ```
