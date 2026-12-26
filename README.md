@@ -90,7 +90,7 @@ Password: 67TM962
    ```
 
 <!-- xtream-accounts:start -->
-Cập nhật lần cuối: 2026-12-26 12:43:06 +0700
+Cập nhật lần cuối: 2026-12-26 18:43:06 +0700
 
 ```
 ServerUrl: http://000.clubxxc.com:8080
@@ -132,12 +132,6 @@ Password: C4934762FD91
 ServerUrl: http://clutchmediabonus.com:80
 Username: alishasnorman@gmail.com
 Password: RSLhrdN29N
-```
-
-```
-ServerUrl: http://crystalott.net:80
-Username: AIO54FZNYV
-Password: UITQX57XGM
 ```
 
 ```
