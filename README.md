@@ -90,7 +90,7 @@ Password: 67TM962
    ```
 
 <!-- xtream-accounts:start -->
-Cập nhật lần cuối: 2026-12-27 18:43:06 +0700
+Cập nhật lần cuối: 2026-12-28 00:43:10 +0700
 
 ```
 ServerUrl: http://000.clubxxc.com:8080
@@ -414,12 +414,6 @@ Password: 9465412766
 ServerUrl: http://shelby.cdnbr.space
 Username: 1020304050
 Password: 5040302010
-```
-
-```
-ServerUrl: http://vivaelbetis.neospaxy.top:8080
-Username: 2541773393843
-Password: f2d0a2797591
 ```
 
 <!-- xtream-accounts:end -->
