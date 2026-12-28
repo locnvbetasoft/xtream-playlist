@@ -90,7 +90,7 @@ Password: 67TM962
    ```
 
 <!-- xtream-accounts:start -->
-Cập nhật lần cuối: 2026-12-28 12:43:06 +0700
+Cập nhật lần cuối: 2026-12-28 18:43:07 +0700
 
 ```
 ServerUrl: http://000.clubxxc.com:8080
@@ -222,12 +222,6 @@ Password: BSK1CV3
 ServerUrl: http://kingtv.net
 Username: Saadmohammadia1
 Password: 52TqLFMZHQMaIvA
-```
-
-```
-ServerUrl: http://line.atlaspro4k.me:80
-Username: 31531c3d9b
-Password: 2091e80a6c23
 ```
 
 ```
@@ -388,8 +382,8 @@ Password: kTABZzA
 
 ```
 ServerUrl: http://pro.creedo.cfd
-Username: OR3547
-Password: 306e02bd6b
+Username: home
+Password: 8b74f090a0
 ```
 
 ```
