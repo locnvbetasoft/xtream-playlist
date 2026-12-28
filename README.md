@@ -90,7 +90,7 @@ Password: 67TM962
    ```
 
 <!-- xtream-accounts:start -->
-Cập nhật lần cuối: 2026-12-28 06:43:07 +0700
+Cập nhật lần cuối: 2026-12-28 12:43:06 +0700
 
 ```
 ServerUrl: http://000.clubxxc.com:8080
@@ -388,8 +388,8 @@ Password: kTABZzA
 
 ```
 ServerUrl: http://pro.creedo.cfd
-Username: home
-Password: 8b74f090a0
+Username: OR3547
+Password: 306e02bd6b
 ```
 
 ```
