@@ -90,7 +90,7 @@ Password: 67TM962
    ```
 
 <!-- xtream-accounts:start -->
-Cập nhật lần cuối: 2026-12-29 06:43:07 +0700
+Cập nhật lần cuối: 2026-12-29 12:43:16 +0700
 
 ```
 ServerUrl: http://000.clubxxc.com:8080
@@ -306,12 +306,6 @@ Password: t7haQQ9
 ServerUrl: http://med.lion4.lat:80
 Username: 26f30b8d
 Password: 753f270e
-```
-
-```
-ServerUrl: http://mgtv.pro:80
-Username: 51469736897468
-Password: 83619085357890
 ```
 
 ```
