@@ -90,7 +90,7 @@ Password: 67TM962
    ```
 
 <!-- xtream-accounts:start -->
-Cập nhật lần cuối: 2026-12-31 00:43:07 +0700
+Cập nhật lần cuối: 2026-12-31 06:43:07 +0700
 
 ```
 ServerUrl: http://000.clubxxc.com:8080
@@ -402,18 +402,6 @@ Password: 9732864368631
 ServerUrl: http://qtuua.pur-4k.com
 Username: ousmadiat104
 Password: 7D433DC61AC0
-```
-
-```
-ServerUrl: http://radiofun.store
-Username: 12345678
-Password: 12345678
-```
-
-```
-ServerUrl: http://radiofun.store
-Username: jUPdt4DWJ
-Password: m1c2TU
 ```
 
 ```
