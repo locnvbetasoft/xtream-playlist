@@ -90,7 +90,7 @@ Password: 67TM962
    ```
 
 <!-- xtream-accounts:start -->
-Cập nhật lần cuối: 2026-12-30 18:43:16 +0700
+Cập nhật lần cuối: 2026-12-31 00:43:07 +0700
 
 ```
 ServerUrl: http://000.clubxxc.com:8080
@@ -114,12 +114,6 @@ Password: 2H84L2S
 ServerUrl: http://222.tvdragon.com:80
 Username: 9c22d95353
 Password: 35f5e101018e
-```
-
-```
-ServerUrl: http://2b2.xyz:8080
-Username: 598248773616
-Password: 728126144474
 ```
 
 ```
@@ -150,18 +144,6 @@ Password: C4934762FD91
 ServerUrl: http://adlsmagnus.xyz:80
 Username: 65911963
 Password: 53666179
-```
-
-```
-ServerUrl: http://blue4k.net:8080
-Username: 598248773616
-Password: 728126144474
-```
-
-```
-ServerUrl: http://blue4k.net:8080
-Username: 893319263033
-Password: 609708172402
 ```
 
 ```
@@ -402,12 +384,6 @@ Password: 123456
 ServerUrl: http://premiumservices.ink
 Username: wbJt2daz
 Password: kTABZzA
-```
-
-```
-ServerUrl: http://pro.creedo.cfd
-Username: OR3547
-Password: 306e02bd6b
 ```
 
 ```
