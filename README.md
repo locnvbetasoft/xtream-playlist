@@ -90,7 +90,7 @@ Password: 67TM962
    ```
 
 <!-- xtream-accounts:start -->
-Cập nhật lần cuối: 2026-12-31 18:43:07 +0700
+Cập nhật lần cuối: 2027-01-01 00:43:12 +0700
 
 ```
 ServerUrl: http://000.clubxxc.com:8080
@@ -108,18 +108,6 @@ Password: N74E12N
 ServerUrl: http://1705gdn-ott.ovh:80
 Username: YKJHZN2
 Password: 2H84L2S
-```
-
-```
-ServerUrl: http://222.tvdragon.com:80
-Username: 9c22d95353
-Password: 35f5e101018e
-```
-
-```
-ServerUrl: http://444.tvdragon.com:80
-Username: 9c22d95353
-Password: 35f5e101018e
 ```
 
 ```
@@ -384,12 +372,6 @@ Password: 123456
 ServerUrl: http://premiumservices.ink
 Username: wbJt2daz
 Password: kTABZzA
-```
-
-```
-ServerUrl: http://pro.creedo.cfd
-Username: OR3547
-Password: 306e02bd6b
 ```
 
 ```
