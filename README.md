@@ -90,7 +90,7 @@ Password: 67TM962
    ```
 
 <!-- xtream-accounts:start -->
-Cập nhật lần cuối: 2027-01-01 00:43:12 +0700
+Cập nhật lần cuối: 2027-01-01 06:43:07 +0700
 
 ```
 ServerUrl: http://000.clubxxc.com:8080
@@ -228,12 +228,6 @@ Password: 2091e80a6c23
 ServerUrl: http://live.8kultra.org
 Username: 1701151030
 Password: 4581026780
-```
-
-```
-ServerUrl: http://live.8kultra.org:80
-Username: 00666724978
-Password: xrchahz
 ```
 
 ```
