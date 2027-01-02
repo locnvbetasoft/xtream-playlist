@@ -90,7 +90,7 @@ Password: 67TM962
    ```
 
 <!-- xtream-accounts:start -->
-Cập nhật lần cuối: 2027-01-02 12:43:11 +0700
+Cập nhật lần cuối: 2027-01-02 18:43:07 +0700
 
 ```
 ServerUrl: http://000.clubxxc.com:8080
@@ -294,12 +294,6 @@ Password: kW6Fmp4
 ServerUrl: http://miotvtop.hdwcam.com:8080
 Username: 18c8e7043743
 Password: e7043743
-```
-
-```
-ServerUrl: http://neorpahe.top:8080
-Username: 4631775306592
-Password: 30a97c5522c1
 ```
 
 ```
